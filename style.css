@@ -198,7 +198,31 @@ button:hover {
 }
 
 .footer {
-  padding: 10px;
-  text-align: center;
-  border-top: 1px solid #ccc;
+  background: #1f2937;
+  color: #e5e7eb;
+  padding: 10px 20px;
+  border-top: 2px solid #026aa7;
+  font-size: 13px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.footer-content a {
+  text-decoration: none;
+  color: #38bdf8;
+  transition: 0.2s ease;
+}
+
+.footer-content a:hover {
+  color: #60a5fa;
+}
+
+.divider {
+  opacity: 0.6;
 }
