@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trello Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <ul id="boards-container"></ul>
+    <button id="btn-new-board">New Board</button>
+  </nav>
+</header>
+<main class="list-container"></main>
+
+<div id="card-dialog" class="dialog hidden">
+  <form id="card-form">
+    <h2>Card Details</h2>
+
+    <input type="text" name="title" placeholder="Title" required />
+    <textarea name="description" placeholder="Description"></textarea>
+    <input type="date" name="dueDate" />
+
+    <div class="dialog-actions">
+      <button type="reset">Cancel</button>
+      <button type="submit">Save</button>
+    </div>
+  </form>
+</div>
+
+<footer class="footer">Footer</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
